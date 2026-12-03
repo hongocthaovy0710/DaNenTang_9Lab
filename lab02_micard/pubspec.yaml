@@ -1,0 +1,33 @@
+name: lab02_micard
+description: "Flutter Lab 2 - MiCard."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_ui: ^1.0.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - images/avatar.png
+    - fonts/Pacifico-OFL.txt
+    - fonts/SourceSans3-OFL.txt
+  fonts:
+    - family: Pacifico
+      fonts:
+        - asset: fonts/Pacifico-Regular.ttf
+    - family: Source Sans 3
+      fonts:
+        - asset: fonts/SourceSans3-Regular.ttf
